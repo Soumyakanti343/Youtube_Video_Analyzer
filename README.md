@@ -2,6 +2,15 @@
 
 An AI-powered YouTube Video Analyzer built with **Streamlit**, **Agno**, and **Groq Llama 3.3 70B Versatile**. Simply provide a YouTube video URL, and the application generates a detailed analysis including the video overview, structured timestamps, key learning points, topic progression, and actionable insights.
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Agno-AI-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Llama%203.3%2070B-6A5ACD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+  <img src="https://img.shields.io/badge/python--dotenv-ECD53F?style=for-the-badge"/>
+</p>
 ---
 
 ##  Features
@@ -19,7 +28,7 @@ An AI-powered YouTube Video Analyzer built with **Streamlit**, **Agno**, and **G
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology | Purpose |
 |------------|---------|

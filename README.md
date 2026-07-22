@@ -49,7 +49,8 @@ youtube-video-analyzer/
 │
 ├── ui.py                       # Streamlit frontend
 ├── youtube_analyzer_groq.py    # AI Agent configuration
-├── requirements.txt            # Project dependencies
+├── Requirements.txt            # Project dependencies
+├── Architecture.png       
 └── README.md                      
 ```
 

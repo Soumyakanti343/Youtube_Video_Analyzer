@@ -76,7 +76,7 @@ GROQ_API_KEY=your_api_key_here
 ### 1. Install the required packages
 
 ```bash
-pip install -r requirements.txt
+pip install -r Requirements.txt
 ```
 
 ### 2. Configure the environment variable
@@ -138,7 +138,7 @@ streamlit run ui.py
 ---
 
 
-## 👨‍💻 Author
+##  Author
 
 **Soumya Kanti Upadhyay**
 
